@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday! 🎂✨</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(135deg, #fdfbfb 0%, #f3f7ff 50%, #fff6f9 100%);
+      color: #1e293b;
+    }
+    .font-mono {
+      font-family: 'Fira Code', monospace;
+    }
+    .soft-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 20px 50px -12px rgba(15, 23, 42, 0.08);
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-anim {
+      animation: float 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-8">
+
+  <main class="max-w-2xl w-full soft-card rounded-3xl p-6 sm:p-10 space-y-8 relative overflow-hidden">
+    
+    <!-- Subtle Top Accent Bar -->
+    <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-sky-400 via-indigo-400 to-rose-400"></div>
+
+    <!-- Header Section -->
+    <header class="text-center space-y-3 pt-2">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-50 border border-sky-200 text-sky-700 font-mono text-xs font-medium">
+        <span>✨ v2026.Birthday</span>
+        <span>•</span>
+        <span>0 Bugs, 100% Vibes</span>
+      </div>
+
+      <div class="text-5xl sm:text-6xl float-anim py-1">🎂</div>
+
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+        Happy Birthday to My Favorite Teacher!
+      </h1>
+      <p class="text-slate-500 text-sm sm:text-base">
+        A little digital card built just for you 💻🌸
+      </p>
+    </header>
+
+    <!-- Main Birthday Message Box -->
+    <section class="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4 text-slate-700 leading-relaxed text-base sm:text-lg">
+      <p>
+        Wishing the happiest of birthdays to my favorite teacher! 🥳🎂 Wishing you a day full of good food, great laughs, and zero stress, and a year ahead filled with good health, peace, and endless blessings. You truly deserve the best day! ✨
+      </p>
+      <p>
+        Also, tysmmmm for always squeezing our meetings into your busy days, guiding me through the <span class="font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md border border-indigo-100">Sarlonesi</span> project, and teaching me so much. 📱 Even though I have to pause projects for a bit to focus on IGCSE (I was forced to🥹), pinky promise we’re doing way more projects in 2028 once I’m done! 🤙 Enjoy your special day! 🎉🎁
+      </p>
+    </section>
+
+    <!-- Cute 3-Step Mini Timeline -->
+    <section class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+      <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-100">
+        <div class="text-xl mb-1">📱</div>
+        <p class="font-mono text-[11px] uppercase tracking-wider text-emerald-700 font-semibold">Milestone 1</p>
+        <p class="text-sm font-bold text-slate-800 mt-0.5">Sarlonesi Project</p>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-100">
+        <div class="text-xl mb-1">📚</div>
+        <p class="font-mono text-[11px] uppercase tracking-wider text-amber-700 font-semibold">Current Pause</p>
+        <p class="text-sm font-bold text-slate-800 mt-0.5">IGCSE Side-Quest</p>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-indigo-50/70 border border-indigo-100">
+        <div class="text-xl mb-1">🤙</div>
+        <p class="font-mono text-[11px] uppercase tracking-wider text-indigo-700 font-semibold">2028 Promise</p>
+        <p class="text-sm font-bold text-slate-800 mt-0.5">Way More Projects!</p>
+      </div>
+    </section>
+
+    <!-- Footer & Interactive Celebration Button -->
+    <footer class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 border-t border-slate-100">
+      <p class="text-sm text-slate-500 font-medium">
+        Made with appreciation by <span class="text-slate-800 font-semibold">Phway</span> 🤍
+      </p>
+
+      <button 
+        onclick="celebrate()" 
+        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white font-semibold text-sm shadow-md transition-all active:scale-95 cursor-pointer"
+      >
+        <span>🎉 Send More Confetti</span>
+      </button>
+    </footer>
+
+  </main>
+
+  <script>
+    function celebrate() {
+      confetti({
+        particleCount: 80,
+        spread: 70,
+        origin: { y: 0.65 },
+        colors: ['#38bdf8', '#818cf8', '#fb7185', '#34d399', '#fbbf24']
+      });
+    }
+
+    // Gentle confetti burst when the page opens
+    window.addEventListener('DOMContentLoaded', () => {
+      setTimeout(celebrate, 350);
+    });
+  </script>
+</body>
+</html>
